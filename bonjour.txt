@@ -1,2 +1,3 @@
 Bonjour, je m'appelle Ghaufran.
 Je suis étudiante en première année informatique.
+Ce fichier est cree dans le cadre du TP Git et Github.
